@@ -55,7 +55,7 @@ for i in range(quantidade):
         "media": media,
     }
 
-# ordena os alunos pela média, do maior para o menor (fora do loop)
+# ordena os alunos pela média, do maior para o menor
 ranking = sorted(
     cadastro_alunos.items(),
     key=lambda item: item[1]["media"],
