@@ -26,8 +26,8 @@ for i in range(quantidade):
     print(f"A soma das notas é: {soma:.2f}.")
 
     numeros_pares = 0
-    for n in range(3):
-        if n % 2 == 0:
+    for nota in (nota1, nota2, nota3):
+        if nota % 2 == 0:
             numeros_pares += 1
     print(f"Quantidade de notas pares: {numeros_pares}")
 
